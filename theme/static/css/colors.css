@@ -1,0 +1,30 @@
+/* Eldritch / dusk palette */
+:root {
+    --pale-shore:         #f0f3f4;
+    --coastal-mist:       #e2e6e8;
+    --tidal-flat:         #d5d9db;
+    --dusk-haze:          #c9cbcd;
+    --abyssal-ink:        #1e2029;
+    --faded-rune:         #5b73dc;
+    --twilight-teal:      #0ad6ff;
+    --dusk-moss:          #38ff9f;
+    --ember-glow:         #ffaf4d;
+    --fading-rose:        #fb5bb6;
+    --vesper-violet:      #8a69f7;
+    --dusk-crimson:       #fb5b66;
+    --last-light-yellow:  #fff952;
+}
+
+/* Recolor the Sixtyfour Convergence color font (eldritch/dusk palette).
+   0,1 = lit pixel; 2,3 = green sub-pixel glow; 4,5 = blue sub-pixel glow.
+   Alphas preserved from the font's default palette (34 -> 13%, 136 -> 53%). */
+@font-palette-values --eldritch-dusk {
+    font-family: 'Sixtyfour_Convergence';
+    override-colors:
+        0 #8a69f7,                      /* Vesper Violet */
+        1 #8a69f7,                      /* Vesper Violet */
+        2 rgb(56 255 159 / 13%),        /* Dusk Moss    */
+        3 rgb(56 255 159 / 53%),        /* Dusk Moss    */
+        4 rgb(10 214 255 / 13%),        /* Twilight Teal */
+        5 rgb(10 214 255 / 53%);        /* Twilight Teal */
+}

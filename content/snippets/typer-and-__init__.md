@@ -1,12 +1,14 @@
-+++
-date = '2025-05-19T16:31:49-04:00'
-draft = false
-title = 'Typer and __init__'
-tags = ['python', 'typer', 'dataclasses', 'dataclass', 'cli']
-+++
-Use Typer to turn classes into CLIs.
-
-<!--more-->
+---
+title: Typer and __init__
+date: 2025-05-19
+summary: Use Typer to turn classes into CLIs.
+tags:
+ - python
+ - typer
+ - dataclasses
+ - dataclass
+ - cli
+---
 
 ### Typer
 

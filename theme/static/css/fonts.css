@@ -1,0 +1,21 @@
+@font-face {
+    font-family: 'Lilex';
+    font-weight: 100 900; /* Defines the range of available weights */
+    font-style: normal;
+    src: url('../fonts/Lilex/Lilex-VariableFont_wght.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Azeret-Mono';
+    font-weight: 100 900; /* Defines the range of available weights */
+    font-style: normal;
+    src: url('../fonts/Azeret_Mono/AzeretMono-VariableFont_wght.ttf') format('truetype');
+}
+
+
+@font-face {
+    font-family: 'Sixtyfour_Convergence';
+    font-weight: 100 900; /* Defines the range of available weights */
+    font-style: normal;
+    src: url('../fonts/Sixtyfour_Convergence/SixtyfourConvergence-Regular-VariableFont_BLED,SCAN,XELA,YELA.ttf') format('truetype');
+}

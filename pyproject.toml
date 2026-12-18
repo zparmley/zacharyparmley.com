@@ -1,0 +1,17 @@
+[project]
+name = "zacharyparmley-com"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "dearpygui>=2.3.1",
+    "pelican-yaml-metadata>=2.1.2",
+    "pelican[markdown]>=4.12.0",
+    "pyobjc-framework-cocoa>=12.2.1",
+]
+
+[dependency-groups]
+dev = [
+    "pyobjc-framework-cocoa>=12.2.1",
+]

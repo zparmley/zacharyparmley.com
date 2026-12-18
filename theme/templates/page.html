@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block html_lang %}{{ page.lang }}{% endblock %}
+
+{% block title %}{{ SITENAME|striptags }} - {{ page.title|striptags }}{%endblock%}
+
+{% block head %}
+  {{ super() }}
+{% endblock %}
+
+{% block content %}
+    {% block content_title %}
+        <h1>{{ page.title }}</h1>
+    {% endblock %}
+    <hr />
+
+    <article class="{{ page.article_class }}">
+
+        {% block page_content %}{{ page.content }}{% endblock page_content %}
+
+        {% if page.modified %}
+            <footer>
+                <p>
+                    Last updated: {{ page.locale_modified }}
+                </p>
+            </footer>
+        {% endif %}
+    </article>
+{% endblock %}
