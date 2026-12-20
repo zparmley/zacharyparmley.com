@@ -36,12 +36,13 @@ zachary.parmley@gmail.com
 
 **Senior Software Engineer, Kalepa** _March 2026 - Present_
 
-- Ongoing
+- Senior Engineer on the Kalepa for IT Team
 
 **Sabbatical**, _December 2024 - December 2025_
 
 - Contributed to open source projects
-- Open-sourced multiple personal projects related to Python GUI development
+- Open-sourced multiple personal projects
+- Learned agentic coding
 
 **Senior Software Engineer, SIRUM** _January 2024 - October 2024_
 
@@ -68,15 +69,15 @@ zachary.parmley@gmail.com
 
 **Engineering Manager, Yelp** _Nov 2015 - March 2018_
 
-- Managed 12+ engineers working on Yelp’s business owner products. Managing teams responsible for mobile apps, websites, and APIs.
+- Managed 12+ engineers working on Yelps business owner products. Managing teams responsible for mobile apps, websites, and APIs.
 - Led cross-team and cross-platform projects collaborating with PMs, engineers, sales, legal, and business development teams.
 - Built new engineering teams focused on business-critical paths. Collaborated with sales and marketing organizations to launch products supporting new customer segments, specifically multi-location, mid market, and national businesses.
 - **Projects**: Data aggregation and visualization, new advertising products (Yelp core offerings), improved marketing experiences for national brands.
 
 **Software Developer, Yelp** _Nov 2012 - Nov 2015_
 
-- Key engineer working on Yelp’s consumer web products, developed backends, apis, javascript, and frontend, partnering with designers and product managers
-- First transfer to embed with Yelp’s first remote engineering team during its largest corporate acquisition. Selected to champion engineering excellence and best practices, along with helping to grow the team.
+- Key engineer working on Yelps consumer web products, developed backends, apis, javascript, and frontend, partnering with designers and product managers
+- First transfer to embed with Yelps first remote engineering team during its largest corporate acquisition. Selected to champion engineering excellence and best practices, along with helping to grow the team.
 - Worked closely with Hamburg and San Francisco organizations to facilitate better communication and improve collaboration between the teams.  Specifically coaching peers on written communication, refactoring, code review, and engineering process.
 - **Projects**: Simpler business categorization UI, Data aggregation services, "new business" classification, local ads middleware and frontend (Yelp core product), Business Details UI refactor (Yelp core product), Built Yelp's Menus product integrating data from multiple partners, Write a Review UI
 

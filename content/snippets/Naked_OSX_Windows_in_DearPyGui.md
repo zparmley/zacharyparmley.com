@@ -38,7 +38,7 @@ dpg.destroy_context()
 
 ## Removing the Decorations
 
-Sometimes I prefer a raw, classic looking window.  Hard edges.  No colored toggles.  Just my app.  AppKit helpfully makes it pretty easy to remove the styling on a 'current window' with something like the following:
+Sometimes I prefer a raw, classic looking window.  Hard edges.  No resize/minimize buttons.  Just my app.  AppKit helpfully makes it pretty easy to remove the styling on a 'current window' with something like the following:
 
 ```python
 from AppKit import (
@@ -53,7 +53,7 @@ def remove_window_dressing():
         current_window.setStyleMask_(NSWindowStyleMaskBorderless)
 ```
 
-The above code is pretty simple and it's easy to see what's going on.  Integrating with Dear PyGui however does increase the complexity a bit.  For starters, we'll need DPG to be in it's rendering loop to successfully invoke `remove_window_dressing`.  The following example demonstrates this.  Note how instead of `dpg.start_dearpygui()` we instead check `while dpg.is_dearpygui_running()` and call `dpg.render_dearpygui_frame()` within that while loop.
+The above code is pretty simple and it's easy to see what's going on.  Integrating with Dear PyGui however does increase the complexity a bit.  For starters, we'll need DPG to be in it's rendering loop to successfully invoke `remove_window_dressing`.  See the following example and note how instead of `dpg.start_dearpygui()` we instead check `while dpg.is_dearpygui_running()` and call `dpg.render_dearpygui_frame()` within that while loop.
 
 
 ```python
@@ -81,10 +81,12 @@ with dpg.window(tag='window'):
 
 dpg.set_primary_window('window', True)
 dpg.show_viewport()
+
 while dpg.is_dearpygui_running():
     if dpg.get_frame_count() == 1:
         remove_window_dressing()
     dpg.render_dearpygui_frame()
+
 dpg.destroy_context()
 ```
 
@@ -94,9 +96,9 @@ Just a bit of added complication - but look at the results!  A bold, naked windo
 
 ## Handling a Dragged Mouse
 
-Dear PyGui conveniently gives us several mouse event handling hooks - `mouse_click_handler`, `mouse_drag_handler` and `mouse_release_handler` - and we're going to use them all.
+Dear PyGui conveniently gives us several mouse event hooks - `mouse_click_handler`, `mouse_drag_handler` and `mouse_release_handler` - and we're going to use all three.
 
-The approach demoed below checks the mouse position on every `mouse_click`.  If it's within certain boundaries, a `drag_mode` is set.  `drag_mode` is always cleared on `mouse_release`.  During `mouse_drag` events, `drag_mode` is checked and, if set, the window is either moved or re-sized.  For the demo, `drag_mode` is set `MOVE` when the mouse is within the menu bar and `RESIZE` when it's in the lower-right corner.
+The approach below checks the mouse position on every `mouse_click`.  If within certain boundaries, a `drag_mode` is set.  `drag_mode` is always cleared on `mouse_release`.  During `mouse_drag` events, `drag_mode` is checked and, if set, the window is either moved or re-sized.  In the demo code, `drag_mode` is set to `MOVE` when the mouse is within the menu bar and `RESIZE` when it's in the lower-right corner.
 
 ```python
 import dearpygui.dearpygui as dpg
@@ -197,4 +199,4 @@ while dpg.is_dearpygui_running():
 dpg.destroy_context()
 ```
 
-If you run the above code, you may notice it can be difficult to tell if you're in the right spot to move or re-size the window.  There's no _indicator_. I like to use the mouse-pointer trick I wrote about in the snippet just previous to this one to give a visual indication if the pointer is in the `click` or `resize` zone. 
+If you run the above code, you may notice it can be difficult to tell if you're in the right spot to move or re-size the window.  There's no _indicator_. I like to use the mouse-pointer trick I wrote about in [OSX Native Tricks with DearPyGui](/osx-native-tricks-with-dearpygui.html) to give a visual indication when the mouse is in the `click` or `resize` zone.
